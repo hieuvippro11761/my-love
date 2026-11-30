@@ -36,14 +36,14 @@
         <div id="wrap">
             <div id="text" style="font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;">
                 <div id="code">
-                    <font color="blue"><span class="say">Gửi em,</span><br>
+                    <font color="#aab1bc"><span class="say">Gửi em,</span><br>
                         <span class="say"> </span><br>
                         <span class="say">Chiếc đồng hồ của mình đã dừng lại rồi.</span><br>
                         <span class="say">Anh xin lỗi vì đã không thể cùng em đi tiếp, xin lỗi vì những lần làm em buồn,
                             và xin lỗi vì lời chia tay lại đến từ anh.</span><br>
                         <span class="say">Cảm ơn em vì khoảng thời gian đã qua. Với anh, đó là những ngày đẹp nhất.</span><br>
                         <span class="say">Mong em luôn bình an và gặp được người thương em trọn vẹn.</span><br>
-                        <span class="say"><span class="space"><img src="image/tym.png" alt=""><br>
+                        <span class="say"><span class="space"></span></span><br>
                                 <span class="say"><span class="space"></span> --ANY IT--</span>
                     </font>
                     </p>
@@ -51,10 +51,10 @@
             </div>
             <div id="clock-box">
                 <span class="STYLE1"></span>
-                <font color="#FF0000">Mình đã đi cùng nhau....</font>
+                <font color="#7f8794">Mình đã đi cùng nhau....</font>
                 <!-- <span class="STYLE1"> Time of love...</span> -->
                 <div id="clock"></div>
-                <font color="#FF0000">15/01/2023 – 29/11/2026</font>
+                <font color="#7f8794">15/01/2023 – 29/11/2026</font>
             </div>
             <canvas id="canvas" width="1100" height="680"></canvas>
         </div>
@@ -91,7 +91,7 @@
             var opts = {
                 seed: {
                     x: width / 2 - 20,
-                    color: "rgb(190, 26, 37)",
+                    color: "rgb(105, 112, 130)",
                     scale: 2
                 },
                 branch: [
@@ -113,7 +113,7 @@
                     ]]
                 ],
                 bloom: {
-                    num: 700,
+                    num: 150,
                     width: 1080,
                     height: 650,
                 },
@@ -187,7 +187,7 @@
                 tree.snapshot("p2", 500, 0, 610, 680);
 
                 canvas.parent().css("background", "url(" + tree.toDataURL('image/png') + ")");
-                canvas.css("background", "#ffe");
+                canvas.css("background", "#14161b");
                 $await(Jscex.Async.sleep(300));
                 canvas.css("background", "none");
             }));
