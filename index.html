@@ -4,7 +4,7 @@
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <link rel="icon" type="image/png" href="image/favicon.ico">
-    <title>Quốc tế phụ nữ</title>
+    <title>Gửi em</title>
     <link type="text/css" rel="stylesheet" href="./renxi/default.css">
     <script type="text/javascript" src="./renxi/jquery.min.js"></script>
     <script type="text/javascript" src="./renxi/jscex.min.js"></script>
@@ -36,14 +36,13 @@
         <div id="wrap">
             <div id="text" style="font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;">
                 <div id="code">
-                    <font color="blue"><span class="say">Gửi nửa kia của anh</span><br>
+                    <font color="blue"><span class="say">Gửi em,</span><br>
                         <span class="say"> </span><br>
-                        <span class="say">Ngày 8/3 chúc một nửa thế giới của anh luôn thành công trong cuộc
-                            sống!</span><br>
-                        <span class="say">Chúc em 8/3 ngập tràn niềm vui và hạnh phúc. Hãy biết rằng được gặp em là điều
-                            may mắn nhất trong cuộc đời anh.</span><br>
-                        <span class="say">Anh không giỏi văn thơ nên không biết phải nói gì. Anh chỉ muốn em biết rằng
-                            anh luôn cố gắng để mọi giây phút em ở bên anh đều ngập tràn niềm vui.</span><br>
+                        <span class="say">Chiếc đồng hồ của mình đã dừng lại rồi.</span><br>
+                        <span class="say">Anh xin lỗi vì đã không thể cùng em đi tiếp, xin lỗi vì những lần làm em buồn,
+                            và xin lỗi vì lời chia tay lại đến từ anh.</span><br>
+                        <span class="say">Cảm ơn em vì khoảng thời gian đã qua. Với anh, đó là những ngày đẹp nhất.</span><br>
+                        <span class="say">Mong em luôn bình an và gặp được người thương em trọn vẹn.</span><br>
                         <span class="say"><span class="space"><img src="image/tym.png" alt=""><br>
                                 <span class="say"><span class="space"></span> --ANY IT--</span>
                     </font>
@@ -52,9 +51,10 @@
             </div>
             <div id="clock-box">
                 <span class="STYLE1"></span>
-                <font color="#FF0000">Mình quen nhau đến nay đã....</font>
+                <font color="#FF0000">Mình đã đi cùng nhau....</font>
                 <!-- <span class="STYLE1"> Time of love...</span> -->
                 <div id="clock"></div>
+                <font color="#FF0000">15/01/2023 – 29/11/2026</font>
             </div>
             <canvas id="canvas" width="1100" height="680"></canvas>
         </div>
@@ -212,12 +212,19 @@
 
 
 
+                // Đồng hồ đã dừng lại lúc 21:26 ngày 29/11/2026
+                var stopped = new Date(2026, 10, 29, 21, 26, 0);
+                var s = Math.floor((stopped - together) / 1000);
+                var d = Math.floor(s / 86400); s %= 86400;
+                var h = Math.floor(s / 3600); s %= 3600;
+                var m = Math.floor(s / 60); s %= 60;
+                var pad = function (n) { return n < 10 ? "0" + n : n; };
+                $("#clock").html("<span class=\"digit\">" + d + "</span> ngày <span class=\"digit\">" + pad(h) +
+                    "</span> giờ <span class=\"digit\">" + pad(m) + "</span> phút <span class=\"digit\">" + pad(s) +
+                    "</span> giây");
+
                 $("#code").show().typewriter();
                 $("#clock-box").fadeIn(500);
-                while (true) {
-                    timeElapse(together);
-                    $await(Jscex.Async.sleep(1000));
-                }
             }));
 
             var runAsync = eval(Jscex.compile("async", function () {
